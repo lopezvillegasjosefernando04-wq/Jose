@@ -13,6 +13,8 @@ public class Prueba {
 int a = 0, b = 0, c = 0, d = 0, e = 0;
     boolean condition = true;
 // --- SOLICITAR VALORES AL USUARIO USANDO SCANNER ---
+
+//YO SOY  EL MEJOR
         
         System.out.println("--- INGRESO DE VALORES ---");
         System.out.print("Ingrese el valor inicial para 'a': ");
